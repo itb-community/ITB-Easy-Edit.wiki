@@ -2,8 +2,9 @@
 # Table of Contents
 
 * modApi
-	* [tileset](#tileset)
-		* [add](#modApi.tileset.add)
+	* [tileset](#modApi.tileset)
+		* [add](#add)
+		* [get](#get)
 
 * tileset
 	* [fields](#fields)
