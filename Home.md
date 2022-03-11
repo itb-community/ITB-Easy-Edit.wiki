@@ -4,12 +4,11 @@
 
 * modApi
     * [[bossList]]
-    * [[corporation]]
     * [[ceo]]
+    * [[corporation]]
     * [[enemyList]]
     * [[island]]
     * [[islandComposite]]
     * [[missionList]]
     * [[structureList]]
-    * [[structures]]
     * [[tileset]]
