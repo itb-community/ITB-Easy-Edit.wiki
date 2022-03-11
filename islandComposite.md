@@ -62,7 +62,7 @@ This will return a islandComposite object, which you can build on using table [f
 &nbsp;
 Returns the islandComposite object for an existing islandComposite with this `islandComposite_id`.
 
-| Vanilla StructureList id |
+| Vanilla IslandComposite id |
 | - |
 | `"archive"` |
 | `"rst"` |
