@@ -1,5 +1,7 @@
 # Table of Contents
 
+* [[global functions]]
+
 * modApi
     * [[bossList]]
     * [[corporation]]
