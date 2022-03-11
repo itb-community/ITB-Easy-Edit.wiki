@@ -34,11 +34,11 @@ This module can be used to add new corporations to the game, or fetch existing o
 To add a new corporation, start by calling this function. Use a unique `corporation_id` for your corporation to avoid potential collisions with corporations from other mods.
 
 &nbsp;
-You can create a corporation based on `Corp_Default` by leaving `base_corporation_id` empty, or you can use the id of an existing corporation to get a better base to start from. Anything you change after that, will only affect your own corporation.
+You can create a corporation with a default base by leaving `base_corporation_id` empty, or you can use the id of an existing corporation to get a better base to start from. Anything you change after that, will only affect your own corporation.
 
 &nbsp;
 
-Example - corporation based on `Corp_Default`:
+Example - corporation with a default base:
 ```lua
 local corporation = modApi.corporation:add("Corp_Example")
 ```
