@@ -63,7 +63,7 @@ Example - Tileset based on the grass tileset used on Archive Island:
 local tileset = modApi.tileset:add("steppes", "grass")
 ```
 
-This will return an object, which you can build on using table [fields](#fields) and [methods](#methods) found on this page.
+This will return a tileset object, which you can build on using table [fields](#fields) and [methods](#methods) found on this page.
 
 &nbsp;
 
@@ -74,7 +74,16 @@ This will return an object, which you can build on using table [fields](#fields)
 &nbsp;
 Returns the tileset object for an existing tileset with this `tileset_id`.
 
-The id's for the vanilla tilesets are: `"grass"`, `"sand"`, `"snow"`, `"acid"`, `"lava"`, `"volcano"`, `"vine"` and `"hologram"`.
+| Vanilla Tileset id |
+| - |
+| `"grass"` |
+| `"sand"` |
+| `"snow"` |
+| `"acid"` |
+| `"lava"` |
+| `"volcano"` |
+| `"vine"` |
+| `"hologram"` |
 
 &nbsp;
 
