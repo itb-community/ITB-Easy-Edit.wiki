@@ -2,7 +2,7 @@
 
 * [[global functions]]
 
-* modApi
+* [[modApi]]
     * [[bossList]]
     * [[ceo]]
     * [[corporation]]
