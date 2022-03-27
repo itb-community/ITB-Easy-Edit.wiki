@@ -4,6 +4,7 @@
 	* [appendBotAssets](#appendBotAssets)
 	* [appendBotUnitAssets](#appendBotUnitAssets)
 	* [appendCombatAssets](#appendCombatAssets)
+	* [appendCombatIconAssets](#appendCombatIconAssets)
 	* [appendEffectAssets](#appendEffectAssets)
 	* [appendEnemyUnitAssets](#appendEnemyUnitAssets)
 	* [appendMechAssets](#appendMechAssets)
@@ -59,6 +60,23 @@ An optional argument `prefix` can be specified to prefix all files added with th
 Example:
 ```lua
 modApi:appendCombatAssets("img/combat", "example_")
+```
+
+&nbsp;
+
+## `appendCombatIconAssets`
+
+- `void` &nbsp; `modApi:appendCombatIconAssets(string path, string prefix)`
+
+Adds all image files in the directory specified by `path`. The `path` is relative to the mod folder of the mod calling this function.
+
+The images will be placed inside `resource.dat` at the location `"img/combat/icons/"`, in order for the game to be able to access the images.
+
+An optional argument `prefix` can be specified to prefix all files added with this string, in order to make them more unique, avoiding collisions with other mods.
+
+Example:
+```lua
+modApi:appendCombatIconAssets("img/combat/icons", "example_")
 ```
 
 &nbsp;
