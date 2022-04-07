@@ -13,6 +13,7 @@
 		* [CEO_Name](#CEO_Name)
 		* [CEO_Personality](#CEO_Personality)
 	* [methods](#methods)
+		* [setFinalMission](#setFinalMission)
 		* [setOffice](#setOffice)
 		* [setPersonality](#setPersonality)
 		* [setPortrait](#setPortrait)
@@ -109,6 +110,20 @@ The id of the personality used by this ceo. Use [setPersonality](#setPersonality
 &nbsp;
 
 ## methods
+
+&nbsp;
+
+## `setFinalMission`
+
+- `void` &nbsp; `setFinalMission(string final_mission)`
+
+&nbsp;
+Specifies the mission for the final island, when this is the ceo of the island in the bottom left corner (RST by deafault).
+
+Example:
+```lua
+ceo:setFinalMission("Mission_Train")
+```
 
 &nbsp;
 
