@@ -1,8 +1,8 @@
 
 # Table of Contents
 
-* modApi
-	* [island](#modApi.island)
+* easyEdit
+	* [island](#easyEdit.island)
 		* [add](#add)
 		* [get](#get)
 
@@ -20,7 +20,7 @@
 
 &nbsp;
 
-# `modApi.island`
+# `easyEdit.island`
 
 &nbsp;
 This module can be used to add new islands to the game, or fetch existing ones.
@@ -43,12 +43,12 @@ You can create an island with a default base by leaving `base_island_id` empty, 
 
 Example - island with a default base:
 ```lua
-local island = modApi.island:add("island_example")
+local island = easyEdit.island:add("island_example")
 ```
 
 Example - island based on Archive island:
 ```lua
-local island = modApi.island:add("island_example", "archive")
+local island = easyEdit.island:add("island_example", "archive")
 ```
 
 This will return a island object, which you can build on using table [fields](#fields) and [methods](#methods) found on this page.
@@ -233,10 +233,10 @@ Copies island variables from another island to this island.
 Example:
 ```lua
 -- First you must create an island object.
-local island = modApi.island:add("island_example")
+local island = easyEdit.island:add("island_example")
 
 -- Then you must fetch the island object of an existing island.
-local other_island = modApi.island:get("pinnacle")
+local other_island = easyEdit.island:get("pinnacle")
 
 -- Finally you can copy the variables from the other island to yours.
 island:copy(other_island)
@@ -254,10 +254,10 @@ Copies island assets from another island to this island.
 Example:
 ```lua
 -- First you must create an island object.
-local island = modApi.island:add("island_example")
+local island = easyEdit.island:add("island_example")
 
 -- Then you must fetch the island object of an existing island.
-local other_island = modApi.island:get("pinnacle")
+local other_island = easyEdit.island:get("pinnacle")
 
 -- Finally you can copy the assets from the other island to yours.
 island:copyAssets(other_island)
