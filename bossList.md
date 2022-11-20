@@ -1,8 +1,8 @@
 
 # Table of Contents
 
-* modApi
-	* [bossList](#modApi.bossList)
+* easyEdit
+	* [bossList](#easyEdit.bossList)
 		* [add](#add)
 		* [get](#get)
 
@@ -16,7 +16,7 @@
 
 &nbsp;
 
-# `modApi.bossList`
+# `easyEdit.bossList`
 
 &nbsp;
 This module can be used to add new bossLists to the game, or fetch existing ones.
@@ -39,12 +39,12 @@ You can create a bossList with a default base by leaving `base_bossList_id` empt
 
 Example - bossList with a default base:
 ```lua
-local bossList = modApi.bossList:add("bossList_example")
+local bossList = easyEdit.bossList:add("bossList_example")
 ```
 
 Example - bossList based on bossList from Archive island:
 ```lua
-local bossList = modApi.bossList:add("bossList_example", "archive")
+local bossList = easyEdit.bossList:add("bossList_example", "archive")
 ```
 
 This will return a bossList object, which you can build on using table [fields](#fields) and [methods](#methods) found on this page.
@@ -117,10 +117,10 @@ Copies bossList variables from another bossList to this bossList.
 Example:
 ```lua
 -- First you must create an bossList object.
-local bossList = modApi.bossList:add("bossList_example")
+local bossList = easyEdit.bossList:add("bossList_example")
 
 -- Then you must fetch the bossList object of an existing bossList.
-local other_bossList = modApi.bossList:get("pinnacle")
+local other_bossList = easyEdit.bossList:get("pinnacle")
 
 -- Finally you can copy the variables from the other bossList to yours.
 bossList:copy(other_bossList)
