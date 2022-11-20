@@ -1,8 +1,8 @@
 
 # Table of Contents
 
-* modApi
-	* [tileset](#modApi.tileset)
+* easyEdit
+	* [tileset](#easyEdit.tileset)
 		* [add](#add)
 		* [get](#get)
 
@@ -34,7 +34,7 @@
 
 &nbsp;
 
-# `modApi.tileset`
+# `easyEdit.tileset`
 
 &nbsp;
 This module can be used to add new tilesets to the game, or fetch existing ones.
@@ -55,12 +55,12 @@ You can create a completely blank tileset by leaving `base_tileset_id` empty, or
 
 Example - Blank tileset:
 ```lua
-local tileset = modApi.tileset:add("steppes")
+local tileset = easyEdit.tileset:add("steppes")
 ```
 
 Example - Tileset based on the grass tileset used on Archive Island:
 ```lua
-local tileset = modApi.tileset:add("steppes", "grass")
+local tileset = easyEdit.tileset:add("steppes", "grass")
 ```
 
 This will return a tileset object, which you can build on using table [fields](#fields) and [methods](#methods) found on this page.
@@ -277,7 +277,7 @@ Copies add tileset data from `baseTileset` to this tileset.
 
 Example:
 ```lua
-local baseTileset = modApi.tileset:get("grass")
+local baseTileset = easyEdit.tileset:get("grass")
 tileset:copy(baseTileset)
 ```
 
@@ -294,7 +294,7 @@ Copies assets from the resource location managed by `baseTileset` to the resourc
 
 Example:
 ```lua
-local baseTileset = modApi.tileset:get("grass")
+local baseTileset = easyEdit.tileset:get("grass")
 tileset:copyAssets(baseTileset, true)
 ```
 
