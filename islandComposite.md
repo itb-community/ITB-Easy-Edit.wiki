@@ -1,8 +1,8 @@
 
 # Table of Contents
 
-* modApi
-	* [islandComposite](#modApi.islandComposite)
+* easyEdit
+	* [islandComposite](#easyEdit.islandComposite)
 		* [add](#add)
 		* [get](#get)
 
@@ -20,7 +20,7 @@
 
 &nbsp;
 
-# `modApi.islandComposite`
+# `easyEdit.islandComposite`
 
 &nbsp;
 This module can be used to add new islandComposites to the game, or fetch existing ones.
@@ -43,12 +43,12 @@ You can create a blank islandComposite by leaving `base_islandComposite_id` empt
 
 Example - blank islandComposite:
 ```lua
-local islandComposite = modApi.islandComposite:add("islandComposite_example")
+local islandComposite = easyEdit.islandComposite:add("islandComposite_example")
 ```
 
 Example - islandComposite based on Archive island:
 ```lua
-local islandComposite = modApi.islandComposite:add("islandComposite_example", "archive")
+local islandComposite = easyEdit.islandComposite:add("islandComposite_example", "archive")
 ```
 
 This will return a islandComposite object, which you can build on using table [fields](#fields) found on this page.
