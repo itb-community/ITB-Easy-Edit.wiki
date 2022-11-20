@@ -1,8 +1,8 @@
 
 # Table of Contents
 
-* modApi
-	* [missionList](#modApi.missionList)
+* easyEdit
+	* [missionList](#easyEdit.missionList)
 		* [add](#add)
 		* [get](#get)
 
@@ -17,7 +17,7 @@
 
 &nbsp;
 
-# `modApi.missionList`
+# `easyEdit.missionList`
 
 &nbsp;
 This module can be used to add new missionLists to the game, or fetch existing ones.
@@ -40,12 +40,12 @@ You can create a missionList with a default base by leaving `base_missionList_id
 
 Example - missionList with a default base:
 ```lua
-local missionList = modApi.missionList:add("missionList_example")
+local missionList = easyEdit.missionList:add("missionList_example")
 ```
 
 Example - missionList based on the archive island missionList:
 ```lua
-local missionList = modApi.missionList:add("missionList_example", "archive")
+local missionList = easyEdit.missionList:add("missionList_example", "archive")
 ```
 
 This will return a missionList object, which you can build on using table [fields](#fields) and [methods](#methods) found on this page.
@@ -127,10 +127,10 @@ Copies missionList variables from another missionList to this missionList.
 Example:
 ```lua
 -- First you must create an missionList object.
-local missionList = modApi.missionList:add("missionList_example")
+local missionList = easyEdit.missionList:add("missionList_example")
 
 -- Then you must fetch the missionList object of an existing missionList.
-local other_missionList = modApi.missionList:get("pinnacle")
+local other_missionList = easyEdit.missionList:get("pinnacle")
 
 -- Finally you can copy the variables from the other missionList to yours.
 missionList:copy(other_missionList)
