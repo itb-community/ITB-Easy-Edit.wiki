@@ -1,13 +1,7 @@
 # Table of Contents
 
 * [[EasyEdit]]
-    * [[Menues]]
-        * [[Boss List Editor]]
-        * [[Enemy List Editor]]
-        * [[Island Editor]]
-        * [[Mission List Editor]]
-        * [[Structure List Editor]]
-    * [[Api]]
+    * Api
         * [[bossList]]
         * [[ceo]]
         * [[corporation]]
