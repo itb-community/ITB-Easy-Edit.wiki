@@ -1,7 +1,7 @@
 
 # Table of Contents
 
-* [Editors](#Easy Edit Editors)
+* [Editors](#Easy-Edit-Editors)
     * [List Editors](#List-Editors)
         * [Boss List Editor](#Boss-List-Editor)
         * [Enemy List Editor](#Enemy-List-Editor)
