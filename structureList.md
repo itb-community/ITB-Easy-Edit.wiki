@@ -1,8 +1,8 @@
 
 # Table of Contents
 
-* modApi
-	* [structureList](#modApi.structureList)
+* easyEdit
+	* [structureList](#easyEdit.structureList)
 		* [add](#add)
 		* [get](#get)
 
@@ -18,7 +18,7 @@
 
 &nbsp;
 
-# `modApi.structureList`
+# `easyEdit.structureList`
 
 &nbsp;
 This module can be used to add new structureLists to the game, or fetch existing ones.
@@ -41,12 +41,12 @@ You can create a structureList with a default base by leaving `base_structureLis
 
 Example - structureList with a default base:
 ```lua
-local structureList = modApi.structureList:add("structureList_example")
+local structureList = easyEdit.structureList:add("structureList_example")
 ```
 
 Example - structureList based on the vanilla structureList:
 ```lua
-local structureList = modApi.structureList:add("structureList_example", "vanilla")
+local structureList = easyEdit.structureList:add("structureList_example", "vanilla")
 ```
 
 This will return a structureList object, which you can build on using table [fields](#fields) and [methods](#methods) found on this page.
@@ -145,10 +145,10 @@ Copies structureList variables from another structureList to this structureList.
 Example:
 ```lua
 -- First you must create an structureList object.
-local structureList = modApi.structureList:add("structureList_example")
+local structureList = easyEdit.structureList:add("structureList_example")
 
 -- Then you must fetch the structureList object of an existing structureList.
-local other_structureList = modApi.structureList:get("vanilla")
+local other_structureList = easyEdit.structureList:get("vanilla")
 
 -- Finally you can copy the variables from the other structureList to yours.
 structureList:copy(other_structureList)
