@@ -1,8 +1,8 @@
 
 # Table of Contents
 
-* modApi
-	* [ceo](#modApi.ceo)
+* eadyEdit
+	* [ceo](#eadyEdit.ceo)
 		* [add](#add)
 		* [get](#get)
 
@@ -20,7 +20,7 @@
 
 &nbsp;
 
-# `modApi.ceo`
+# `eadyEdit.ceo`
 
 &nbsp;
 This module can be used to add new ceos to the game, or fetch existing ones.
@@ -41,12 +41,12 @@ You can create a ceo with a default base by leaving `base_ceo_id` empty, or you 
 
 Example - ceo with a default base:
 ```lua
-local ceo = modApi.ceo:add("ceo_example")
+local ceo = eadyEdit.ceo:add("ceo_example")
 ```
 
 Example - ceo based on Dewey Alms:
 ```lua
-local ceo = modApi.ceo:add("ceo_example", "dewey")
+local ceo = eadyEdit.ceo:add("ceo_example", "dewey")
 ```
 
 This will return a ceo object, which you can build on using table [fields](#fields) and [methods](#methods) found on this page.
