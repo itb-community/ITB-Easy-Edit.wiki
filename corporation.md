@@ -1,8 +1,8 @@
 
 # Table of Contents
 
-* modApi
-	* [corporation](#modApi.corporation)
+* easyEdit
+	* [corporation](#easyEdit.corporation)
 		* [add](#add)
 		* [get](#get)
 
@@ -19,7 +19,7 @@
 
 &nbsp;
 
-# `modApi.corporation`
+# `easyEdit.corporation`
 
 &nbsp;
 This module can be used to add new corporations to the game, or fetch existing ones.
@@ -40,12 +40,12 @@ You can create a corporation with a default base by leaving `base_corporation_id
 
 Example - corporation with a default base:
 ```lua
-local corporation = modApi.corporation:add("Corp_Example")
+local corporation = easyEdit.corporation:add("Corp_Example")
 ```
 
 Example - corporation based on Archive corporation:
 ```lua
-local corporation = modApi.corporation:add("Corp_Example", "Corp_Grass")
+local corporation = easyEdit.corporation:add("Corp_Example", "Corp_Grass")
 ```
 
 This will return a corporation object, which you can build on using table [fields](#fields) found on this page.
