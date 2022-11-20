@@ -1,8 +1,8 @@
 
 # Table of Contents
 
-* modApi
-	* [enemyList](#modApi.enemyList)
+* easyEdit
+	* [enemyList](#easyEdit.enemyList)
 		* [add](#add)
 		* [get](#get)
 
@@ -16,7 +16,7 @@
 
 &nbsp;
 
-# `modApi.enemyList`
+# `easyEdit.enemyList`
 
 &nbsp;
 This module can be used to add new enemyLists to the game, or fetch existing ones.
@@ -39,12 +39,12 @@ You can create a enemyList with a default base by leaving `base_enemyList_id` em
 
 Example - enemyList with a default base:
 ```lua
-local enemyList = modApi.enemyList:add("enemyList_example")
+local enemyList = easyEdit.enemyList:add("enemyList_example")
 ```
 
 Example - enemyList based on the vanilla enemyList:
 ```lua
-local enemyList = modApi.enemyList:add("enemyList_example", "vanilla")
+local enemyList = easyEdit.enemyList:add("enemyList_example", "vanilla")
 ```
 
 This will return a enemyList object, which you can build on using table [fields](#fields) and [methods](#methods) found on this page.
@@ -145,10 +145,10 @@ Copies enemyList variables from another enemyList to this enemyList.
 Example:
 ```lua
 -- First you must create an enemyList object.
-local enemyList = modApi.enemyList:add("enemyList_example")
+local enemyList = easyEdit.enemyList:add("enemyList_example")
 
 -- Then you must fetch the enemyList object of an existing enemyList.
-local other_enemyList = modApi.enemyList:get("vanilla")
+local other_enemyList = easyEdit.enemyList:get("vanilla")
 
 -- Finally you can copy the variables from the other enemyList to yours.
 enemyList:copy(other_enemyList)
