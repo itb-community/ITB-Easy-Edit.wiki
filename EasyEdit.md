@@ -21,7 +21,7 @@ In the [Island Editor](#Island-Editor) you can change the lists that will be use
 
 In the [World Editor](#World-Editor) you can change which island will spawn in which location.
 
-*Note 1: If there are any missing items in any lists (from disabled mods for instance), the lists will not be applied in an attempt to prevent crashes*
+*Note: If there are any missing items in any lists (from disabled mods for instance), the lists will not be applied in an attempt to prevent crashes*
 
 &nbsp;
 
@@ -93,7 +93,7 @@ In this editor you can change the lists that will be used to spawn items on each
 | Mission List | Change the [Mission List](#Mission-List-Editor) for the island |
 | Structure List | Change the [Structure List](#Structure-List-Editor) for the island |
 
-*Note: A restart is required for island art to change. Enter the [World Editor](#World-Editor) and make sure none of the islands have any warning indicator on them after changing island art.
+*Note: A restart is required for island art to change. Enter the [World Editor](#World-Editor) and make sure none of the islands have any warning indicator on them after changing island art*
 
 &nbsp;
 
