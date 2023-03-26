@@ -44,7 +44,7 @@ local enemyList = easyEdit.enemyList:add("enemyList_example")
 
 Example - enemyList based on the vanilla enemyList:
 ```lua
-local enemyList = easyEdit.enemyList:add("enemyList_example", "vanilla")
+local enemyList = easyEdit.enemyList:add("enemyList_example", "archive")
 ```
 
 This will return a enemyList object, which you can build on using table [fields](#fields) and [methods](#methods) found on this page.
@@ -60,7 +60,10 @@ Returns the enemyList object for an existing enemyList with this `enemyList_id`.
 
 | Vanilla EnemyList id |
 | - |
-| `"vanilla"` |
+| `"archive"` |
+| `"rst"` |
+| `"pinnacle"` |
+| `"detritus"` |
 
 &nbsp;
 
@@ -148,7 +151,7 @@ Example:
 local enemyList = easyEdit.enemyList:add("enemyList_example")
 
 -- Then you must fetch the enemyList object of an existing enemyList.
-local other_enemyList = easyEdit.enemyList:get("vanilla")
+local other_enemyList = easyEdit.enemyList:get("archive")
 
 -- Finally you can copy the variables from the other enemyList to yours.
 enemyList:copy(other_enemyList)
