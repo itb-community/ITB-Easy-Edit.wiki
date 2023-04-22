@@ -21,6 +21,17 @@ In the [Island Editor](#Island-Editor) you can change the lists that will be use
 
 In the [World Editor](#World-Editor) you can change which island will spawn in which location.
 
+Mods can add items to these lists. The player can also manually adjust these lists through the UI in the various list editors. Lists that are in their **default state** will have a grayed-out button next to them; lists that have been **modified from their default state** by the player or by mods adding items to them will have a red button next to them, which will return the list to its default state if clicked twice.
+
+Lists that are in their default state will automatically update if mods that add "default" items to those lists are added or removed. Lists that have been modified from their default state will not automatically update.
+
+To add a "default" item to a list, see the corresponding entry for that list type, but alter the syntax to include `._default` when using the `add` method:
+
+```lua
+local missionList = easyEdit.missionList:get("archive")
+missionList.addMission(missionList._default , "missionId", LOW_THREAT)
+```
+
 *Note: If there are any missing items in any lists (from disabled mods for instance), the lists will not be applied in an attempt to prevent crashes*
 
 &nbsp;
